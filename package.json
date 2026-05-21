@@ -1,0 +1,17 @@
+{
+  "name": "sentinel-ragops-platform",
+  "version": "1.0.0",
+  "description": "Production-style GenAI RAG operations platform with retrieval, evals, guardrails, citations, and API observability.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "lint": "node --check src/server.js && node --check src/rag/chunker.js && node --check src/rag/embeddings.js && node --check src/rag/vectorStore.js && node --check src/rag/answerEngine.js && node --check src/rag/evaluator.js"
+  },
+  "keywords": ["genai", "rag", "retrieval", "evals", "observability"],
+  "author": "Shubh0808",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

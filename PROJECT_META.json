@@ -1,0 +1,13 @@
+{
+  "name": "sentinel-ragops-platform",
+  "description": "Production-style GenAI RAG operations platform with retrieval, evals, guardrails, citations, and API observability.",
+  "topics": [
+    "genai",
+    "rag",
+    "ai-engineering",
+    "observability",
+    "nodejs",
+    "devsecops",
+    "testing"
+  ]
+}

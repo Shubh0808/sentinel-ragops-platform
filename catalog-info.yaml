@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sentinel-ragops-platform
+  description: RAG operations platform with retrieval, evals, and citations
+  tags:
+    - genai
+    - rag
+    - observability
+spec:
+  type: service
+  lifecycle: experimental
+  owner: shubh0808
